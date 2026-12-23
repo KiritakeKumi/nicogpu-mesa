@@ -1,4 +1,5 @@
-/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
+/* SPDX-License-Identifier: (GPL-2.0-only WITH Linux-syscall-note) OR MIT */
+/* Copyright (c) 2026 Kiritake Kumi */
 /* nicogpu_uapi.h -- PROVISIONAL ioctl/mmap ABI of the nicogpu DRM render node (/dev/dri/renderD*; ABI v5),
  * the UAPI spec draft defers Linux ioctl numbering; since ABI v4 the driver is a DRM render node and every ioctl
  * is a DRM driver ioctl: request nr = DRM_COMMAND_BASE (0x40) + the DRM_NICOGPU_* index below, magic 'd' (the

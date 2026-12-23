@@ -41,5 +41,9 @@ not built by the Mesa build system; each file documents how to build it.
 
 ## License
 
-MIT; see `LICENSE`.  Exception: `src/include/nicogpu_uapi.h` keeps its
-GPL-2.0-with-Linux-syscall-note SPDX tag (kernel UAPI header).
+MIT; see `LICENSE`.  Exception: `src/include/nicogpu_uapi.h` (kernel UAPI
+header) is `(GPL-2.0-only WITH Linux-syscall-note) OR MIT`.
+
+The optional `hal` backend links the nicogpu functional model, which is
+licensed `CERN-OHL-S-2.0 OR LicenseRef-NICOWORKS-Commercial`; binaries that
+include it are subject to those terms.
